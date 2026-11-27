@@ -1,0 +1,8 @@
+# Analysis notebooks and manuscript scripts (versions used for the reported results)
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+statsmodels==0.14.6
+matplotlib==3.9.4
+python-docx==1.2.0   # manuscript/make_table4.py only

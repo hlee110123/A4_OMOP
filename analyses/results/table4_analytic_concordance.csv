@@ -1,0 +1,17 @@
+analysis,measure,omop,omop_lo,omop_hi,n,published,published_ci,source,note
+Plasma p-tau217,"AUROC, amyloid PET ≥20 CL",0.8668944876652869,0.8488594440681373,0.8848543458494353,1644.0,0.87,0.85 to 0.88,Rissman 2024,
+Plasma p-tau217,"AUROC, amyloid PET ≥33 CL",0.8869658226191439,0.8706939104743922,0.9030090943442948,1644.0,0.89,0.87 to 0.90,Rissman 2024,
+Plasma p-tau217,Spearman correlation with centiloids,0.7336550244648739,0.7097906802838078,0.7558372042895039,1644.0,0.73,0.71 to 0.75,Rissman 2024,
+CSF Aβ42/40,Spearman correlation with centiloids,-0.5318286957129014,-0.6130362145631565,-0.43950090351535215,281.0,-0.54,-0.62 to -0.45,Rissman 2024,
+CDR-Global > 0 at week 240,"Low amyloid tertile, modeled %",19.937187535499856,15.980879291596075,24.586327211540528,394.0,19.0,15 to 23,Rentz 2024,GEE; all randomized vs published mITT
+CDR-Global > 0 at week 240,"Intermediate amyloid tertile, modeled %",34.47025944802831,29.49576656450827,39.80999342140273,379.0,35.0,30 to 40,Rentz 2024,GEE; all randomized vs published mITT
+CDR-Global > 0 at week 240,"High amyloid tertile, modeled %",44.03854007830063,38.67280817045615,49.54727375912625,392.0,41.0,37 to 47,Rentz 2024,GEE; all randomized vs published mITT
+PACC,Treatment difference at week 240,-0.16241889194176995,-0.48131434124628886,0.15647655736274896,,-0.3,-0.82 to 0.22,Sperling 2023,spline mixed model approximating the published cLDA
+Amyloid PET,"Change in centiloids, Solanezumab",12.562389655172415,10.414849026268936,14.709930284075895,406.0,11.6,,Sperling 2023,observed mean change vs published model estimate
+Amyloid PET,"Change in centiloids, Placebo",21.140940749414522,19.174336928443896,23.107544570385148,427.0,19.3,,Sperling 2023,observed mean change vs published model estimate
+CDR-Global progression,"Solanezumab, Kaplan-Meier % by week 240",34.441418567756955,,,,35.0,,Sperling 2023,
+CDR-Global progression,"Placebo, Kaplan-Meier % by week 240",30.7060992238271,,,,32.0,,Sperling 2023,
+Secondary endpoint,"CFI combined, treatment difference",-0.10588833271814457,,,,0.58,,Sperling 2023,unadjusted difference vs published adjusted model
+Secondary endpoint,"CDR-SB, treatment difference",-0.020684209881124627,,,,0.12,,Sperling 2023,unadjusted difference vs published adjusted model
+Secondary endpoint,"ADL partner score, treatment difference",-0.08430617026815934,,,,-0.61,,Sperling 2023,unadjusted difference vs published adjusted model
+Plasma Aβ42/40 (ELISA),"AUROC, amyloid PET ≥20 CL",0.582917995076476,,,,,,,no published comparator in the three source papers

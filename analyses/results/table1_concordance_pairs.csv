@@ -1,0 +1,53 @@
+characteristic,arm,omop,published,abs_diff
+Age — yr,Solanezumab,71.7,72.0,0.29999999999999716
+Age — yr,Placebo,71.7,71.9,0.20000000000000284
+Female — no. (%),Solanezumab,58.3,58.3,0.0
+Female — no. (%),Placebo,60.4,60.4,0.0
+Education — yr,Solanezumab,16.6,16.6,0.0
+Education — yr,Placebo,16.5,16.6,0.10000000000000142
+White,Solanezumab,94.3,94.1,0.20000000000000284
+White,Placebo,93.9,94.2,0.29999999999999716
+Black,Solanezumab,2.1,2.1,0.0
+Black,Placebo,2.7,2.6,0.10000000000000009
+Asian,Solanezumab,1.9,2.0,0.10000000000000009
+Asian,Placebo,2.2,2.2,0.0
+Other or missing,Solanezumab,1.7,1.8,0.10000000000000009
+Other or missing,Placebo,1.2,1.0,0.19999999999999996
+Not Hispanic or Latino,Solanezumab,96.2,96.1,0.10000000000000853
+Not Hispanic or Latino,Placebo,96.1,96.1,0.0
+Hispanic or Latino,Solanezumab,2.8,2.8,0.0
+Hispanic or Latino,Placebo,3.0,3.1,0.10000000000000009
+Ethnicity unknown,Solanezumab,1.0,1.1,0.10000000000000009
+Ethnicity unknown,Placebo,0.8,0.9,0.09999999999999998
+Family history of dementia,Solanezumab,73.0,72.9,0.09999999999999432
+Family history of dementia,Placebo,77.2,77.0,0.20000000000000284
+ApoE e2/e2,Solanezumab,0.3,0.2,0.09999999999999998
+ApoE e2/e2,Placebo,0.0,0.0,0.0
+ApoE e2/e3,Solanezumab,4.8,5.0,0.20000000000000018
+ApoE e2/e3,Placebo,5.6,5.7,0.10000000000000053
+ApoE e2/e4,Solanezumab,2.2,2.3,0.09999999999999964
+ApoE e2/e4,Placebo,3.7,3.8,0.09999999999999964
+ApoE e3/e3,Solanezumab,35.6,35.8,0.19999999999999574
+ApoE e3/e3,Placebo,35.7,35.7,0.0
+ApoE e3/e4,Solanezumab,48.8,48.4,0.3999999999999986
+ApoE e3/e4,Placebo,47.0,46.8,0.20000000000000284
+ApoE e4/e4,Solanezumab,8.1,8.3,0.20000000000000107
+ApoE e4/e4,Placebo,8.0,8.1,0.09999999999999964
+ApoE e4 carrier,Solanezumab,59.2,59.0,0.20000000000000284
+ApoE e4 carrier,Placebo,58.7,58.7,0.0
+Amyloid SUVR,Solanezumab,1.3,1.3,0.0
+Amyloid SUVR,Placebo,1.3,1.3,0.0
+Centiloids,Solanezumab,66.1,66.2,0.10000000000000853
+Centiloids,Placebo,66.0,65.9,0.09999999999999432
+PACC score,Solanezumab,-0.0,0.0,0.0
+PACC score,Placebo,0.0,0.0,0.0
+LMDR score,Solanezumab,12.6,12.6,0.0
+LMDR score,Placebo,12.7,12.7,0.0
+MMSE score,Solanezumab,28.8,28.8,0.0
+MMSE score,Placebo,28.8,28.8,0.0
+CFI combined score,Solanezumab,4.1,4.0,0.09999999999999964
+CFI combined score,Placebo,3.6,3.6,0.0
+ADL partner score,Solanezumab,43.3,43.4,0.10000000000000142
+ADL partner score,Placebo,43.5,43.5,0.0
+CDR-SB score,Solanezumab,0.1,0.1,0.0
+CDR-SB score,Placebo,0.0,0.0,0.0
