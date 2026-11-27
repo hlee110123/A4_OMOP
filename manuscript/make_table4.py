@@ -64,7 +64,7 @@ notes = ("OMOP estimates use all randomized participants (578 solanezumab, 591 p
  "ᵇ Generalized estimating equation model of a non-zero CDR-Global score at each visit, fitted within each tertile. "
  "ᶜ Spline mixed model approximating the published constrained longitudinal analysis. "
  "ᵈ Observed mean change among participants with a follow-up scan at week 220 or later; published values are model estimates. "
- "ᵉ Unadjusted differences in change from baseline (solanezumab minus placebo) at week 200 or later; published values are from adjusted longitudinal models. "
+ "ᵉ Unadjusted differences in change from baseline (solanezumab minus placebo) among participants assessed at the week-240 visit; published values are from adjusted longitudinal models. "
  "AUROC, area under the receiver operating characteristic curve; CCC, concordance correlation coefficient; CDR, Clinical Dementia Rating; CDR-SB, CDR Sum of Boxes; CFI, Cognitive Function Index; "
  "ADL, activities of daily living; CL, Centiloids; CSF, cerebrospinal fluid; PACC, Preclinical Alzheimer Cognitive Composite; PET, positron emission tomography.")
 q = doc.add_paragraph(notes); q.runs[0].font.size = Pt(8.5)

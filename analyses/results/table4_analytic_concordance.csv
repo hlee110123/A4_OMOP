@@ -11,7 +11,7 @@ Amyloid PET,"Change in centiloids, Solanezumab",12.562389655172415,10.4148490262
 Amyloid PET,"Change in centiloids, Placebo",21.140940749414522,19.174336928443896,23.107544570385148,427.0,19.3,,Sperling 2023,observed mean change vs published model estimate
 CDR-Global progression,"Solanezumab, Kaplan-Meier % by week 240",34.441418567756955,,,,35.0,,Sperling 2023,
 CDR-Global progression,"Placebo, Kaplan-Meier % by week 240",30.7060992238271,,,,32.0,,Sperling 2023,
-Secondary endpoint,"CFI combined, treatment difference",-0.10588833271814457,,,,0.58,,Sperling 2023,unadjusted difference vs published adjusted model
-Secondary endpoint,"CDR-SB, treatment difference",-0.020684209881124627,,,,0.12,,Sperling 2023,unadjusted difference vs published adjusted model
-Secondary endpoint,"ADL partner score, treatment difference",-0.08430617026815934,,,,-0.61,,Sperling 2023,unadjusted difference vs published adjusted model
+Secondary endpoint,"CFI combined, treatment difference",0.3152888111347154,-0.33929859844602217,0.969876220715453,820.0,0.58,-0.18 to 1.34,Sperling 2023,unadjusted difference at the week-240 visit vs published adjusted model
+Secondary endpoint,"CDR-SB, treatment difference",0.12021452145214528,-0.06074550622801264,0.30117454913230324,824.0,0.12,-0.06 to 0.29,Sperling 2023,unadjusted difference at the week-240 visit vs published adjusted model
+Secondary endpoint,"ADL partner score, treatment difference",-0.6209445902145394,-1.390790924139522,0.14890174371044318,821.0,-0.61,-1.44 to 0.23,Sperling 2023,unadjusted difference at the week-240 visit vs published adjusted model
 Plasma Aβ42/40 (ELISA),"AUROC, amyloid PET ≥20 CL",0.582917995076476,,,,,,,no published comparator in the three source papers
